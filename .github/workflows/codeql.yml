@@ -1,0 +1,16 @@
+import math
+
+from matplotlib.pyplot import pie
+Potega=int(input("Podaj liczbe a ja ją zpoteguje:"))
+Jaka_potega=int(input("Przez jaka potge?:"))
+
+def obliczenia(Potega):
+    print(f"Potega liczby {Potega} wynosi: {Potega**Jaka_potega}.")
+print(obliczenia(Potega))
+
+Liczba=int(input("Podaj liczbe a ja ją zpierwiaskuje."))
+Jaki_pierwiastek=int(input("Jaki pierwisatek?: "))
+def pierwiastki():
+    pierwiastek = math.sqrt(Liczba)
+    print(f"Liczba {Liczba} po spierwiatkowaniu wynosi {pierwiastek}")
+print(pierwiastki())
