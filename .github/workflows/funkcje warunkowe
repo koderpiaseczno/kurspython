@@ -1,0 +1,39 @@
+ Program: Przykład działania funkcji warunkowych w Pythonie
+
+print("=== PRZYKŁAD DZIAŁANIA FUNKCJI WARUNKOWYCH ===\n")
+
+# Pobieramy dane od użytkownika
+wiek = int(input("Podaj swój wiek: "))
+
+# Instrukcje warunkowe sprawdzające różne przypadki
+if wiek < 0:
+    print("Nie możesz mieć ujemnego wieku!")
+elif wiek < 12:
+    print("Jesteś dzieckiem.")
+elif wiek < 18:
+    print("Jesteś nastolatkiem.")
+elif wiek < 65:
+    print("Jesteś dorosły.")
+else:
+    print("Jesteś seniorem.")
+
+# Drugi przykład: sprawdzenie liczby parzystej / nieparzystej
+print("\n--- Dodatkowy przykład ---")
+liczba = int(input("Podaj dowolną liczbę całkowitą: "))
+
+if liczba % 2 == 0:
+    print(f"Liczba {liczba} jest parzysta.")
+else:
+    print(f"Liczba {liczba} jest nieparzysta.")
+
+# Trzeci przykład: zagnieżdżone instrukcje warunkowe
+print("\n--- Zagnieżdżony if ---")
+temperatura = float(input("Podaj temperaturę w °C: "))
+
+if temperatura > 0:
+    if temperatura > 30:
+        print("Jest bardzo gorąco!")
+    else:
+        print("Temperatura powyżej zera, ale nie upał.")
+else:
+    print("Temperatura poniżej zera, jest zimno.")
