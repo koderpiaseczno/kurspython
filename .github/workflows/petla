@@ -1,6 +1,10 @@
+print("Funkcjia petli: ")
 def wypisz_liczby(n):
     for i in range(1, n + 1):  # pętla od 1 do n
         print(i)
-
-# Wywołanie funkcji
 wypisz_liczby(5)
+import math
+from import pie
+liczba=input(int("Podaj liczbe a ja ja spierwiastkuje: "))
+print(math.sqrt(liczba)
+
